@@ -1,0 +1,21 @@
+{
+  "name": "tomorrow-world",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tomorrow World — an explorable 3D prototype of a believable future district.",
+  "license": "MIT",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build:web": "tsc -p app-web/tsconfig.web.json",
+    "build:node": "tsc -p scripts/tsconfig.node.json",
+    "validate:manifests": "npm run build:node && node dist-node/scripts/validate-manifests.js",
+    "test:timeline": "npm run build:node && node dist-node/scripts/test-timeline.js",
+    "test:arch": "npm run build:node && node dist-node/scripts/test-architecture.js",
+    "check:boundaries": "node scripts/check-boundaries.mjs",
+    "serve:web": "node scripts/serve.mjs app-web 5188",
+    "dev:web": "npm run build:web && npm run serve:web",
+    "verify": "npm run typecheck && npm run check:boundaries && npm run build:web && npm run validate:manifests && npm run test:timeline && npm run test:arch"
+  }
+}

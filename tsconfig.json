@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "packages/world-core/src/**/*.ts",
+    "content/**/*.ts",
+    "app-web/engine/**/*.ts",
+    "app-web/ui/**/*.ts",
+    "app-web/main.ts",
+    "tests/**/*.ts"
+  ]
+}

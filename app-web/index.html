@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d10" />
+    <title>Tomorrow World — Block 01</title>
+    <meta name="description" content="Walk through the futures we might build. An interactive 3D prototype of Tomorrow District." />
+    <link rel="stylesheet" href="./ui/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+    </div>
+
+    <!-- Boot overlay (removed after first frame) -->
+    <div class="boot">
+      <div class="wrap">
+        <div class="mark">TOMORROW WORLD</div>
+        <div class="bar"><i></i></div>
+      </div>
+    </div>
+
+    <!--
+      Track A runs compiled ES modules from ./dist-esm/ with NO bundler and NO
+      npm dependencies. Build once with the repo's compile script:
+        npm run build:web       (or: tsc -p app-web/tsconfig.web.json)
+      then serve this folder statically.
+    -->
+    <script type="module" src="./dist-esm/app-web/main.js"></script>
+
+    <noscript>
+      <div class="fatal"><div class="box"><h2>JavaScript required</h2><p>Tomorrow World is an interactive 3D experience and needs JavaScript enabled.</p></div></div>
+    </noscript>
+  </body>
+</html>

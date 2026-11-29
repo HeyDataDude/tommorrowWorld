@@ -1,0 +1,13 @@
+{
+  "name": "@tomorrow-world/world-core",
+  "version": "0.1.0",
+  "description": "Framework-agnostic domain model, schema validation, and scenario/timeline resolution for Tomorrow World. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "sideEffects": false
+}

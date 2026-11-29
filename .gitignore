@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-node/
+.vite/
+# Note: app-web/dist-esm/ IS committed so Track A runs with no build step.
+*.log
+.DS_Store
+.playwright-artifacts/
+test-results/
+playwright-report/
+coverage/
+
+# committed build excludes sourcemaps
+app-web/dist-esm/**/*.map
